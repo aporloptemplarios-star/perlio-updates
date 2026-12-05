@@ -1,0 +1,420 @@
+{
+ "cuello": {
+  "objetos": [
+   "cuello"
+  ],
+  "triangulos": 84,
+  "hueso": "Neck"
+ },
+ "cabeza_piel": {
+  "objetos": [
+   "cabeza_piel",
+   "cabeza_piel#ojos",
+   "cabeza_piel#cejas"
+  ],
+  "triangulos": 468,
+  "hueso": "Head"
+ },
+ "pasamontanas": {
+  "objetos": [
+   "pasamontanas",
+   "pasamontanas#ojos",
+   "pasamontanas#iris"
+  ],
+  "triangulos": 362,
+  "hueso": "Head"
+ },
+ "bandana": {
+  "objetos": [
+   "bandana"
+  ],
+  "triangulos": 308,
+  "hueso": "Head"
+ },
+ "gafas": {
+  "objetos": [
+   "gafas",
+   "gafas#lente",
+   "gafas#goma"
+  ],
+  "triangulos": 468,
+  "hueso": "Head"
+ },
+ "gafas_sol": {
+  "objetos": [
+   "gafas_sol",
+   "gafas_sol#lente"
+  ],
+  "triangulos": 484,
+  "hueso": "Head"
+ },
+ "auriculares": {
+  "objetos": [
+   "auriculares"
+  ],
+  "triangulos": 246,
+  "hueso": "Head"
+ },
+ "visor": {
+  "objetos": [
+   "visor",
+   "visor#marco"
+  ],
+  "triangulos": 324,
+  "hueso": "Head"
+ },
+ "nvg": {
+  "objetos": [
+   "nvg",
+   "nvg#lente"
+  ],
+  "triangulos": 316,
+  "hueso": "Head"
+ },
+ "mascara_gas": {
+  "objetos": [
+   "mascara_gas",
+   "mascara_gas#duro",
+   "mascara_gas#lente"
+  ],
+  "triangulos": 932,
+  "hueso": "Head"
+ },
+ "casco_mich": {
+  "objetos": [
+   "casco_mich",
+   "casco_mich#banda",
+   "casco_mich#duro",
+   "casco_mich#correa"
+  ],
+  "triangulos": 1172,
+  "hueso": "Head"
+ },
+ "casco_fast": {
+  "objetos": [
+   "casco_fast",
+   "casco_fast#duro",
+   "casco_fast#correa"
+  ],
+  "triangulos": 940,
+  "hueso": "Head"
+ },
+ "casco_pasgt": {
+  "objetos": [
+   "casco_pasgt",
+   "casco_pasgt#banda",
+   "casco_pasgt#correa"
+  ],
+  "triangulos": 792,
+  "hueso": "Head"
+ },
+ "casco_riot": {
+  "objetos": [
+   "casco_riot",
+   "casco_riot#duro"
+  ],
+  "triangulos": 788,
+  "hueso": "Head"
+ },
+ "casco_pesado": {
+  "objetos": [
+   "casco_pesado",
+   "casco_pesado#placa",
+   "casco_pesado#lente",
+   "casco_pesado#guardas"
+  ],
+  "triangulos": 1072,
+  "hueso": "Head"
+ },
+ "boonie": {
+  "objetos": [
+   "boonie",
+   "boonie#banda"
+  ],
+  "triangulos": 1006,
+  "hueso": "Head"
+ },
+ "gorro": {
+  "objetos": [
+   "gorro",
+   "gorro#vuelta"
+  ],
+  "triangulos": 706,
+  "hueso": "Head"
+ },
+ "boina": {
+  "objetos": [
+   "boina",
+   "boina#banda",
+   "boina#insignia"
+  ],
+  "triangulos": 540,
+  "hueso": "Head"
+ },
+ "gorra": {
+  "objetos": [
+   "gorra",
+   "gorra#visera"
+  ],
+  "triangulos": 546,
+  "hueso": "Head"
+ },
+ "capucha": {
+  "objetos": [
+   "capucha"
+  ],
+  "triangulos": 604,
+  "hueso": "Head"
+ },
+ "chaleco_placas": {
+  "objetos": [
+   "chaleco_placas",
+   "chaleco_placas#correas",
+   "chaleco_placas#faja",
+   "chaleco_placas#molle",
+   "chaleco_placas#duro"
+  ],
+  "triangulos": 956,
+  "hueso": "Spine2"
+ },
+ "bolsas_a": {
+  "objetos": [
+   "bolsas_a"
+  ],
+  "triangulos": 280,
+  "hueso": "Spine2"
+ },
+ "bolsas_b": {
+  "objetos": [
+   "bolsas_b"
+  ],
+  "triangulos": 348,
+  "hueso": "Spine2"
+ },
+ "bolsas_c": {
+  "objetos": [
+   "bolsas_c"
+  ],
+  "triangulos": 280,
+  "hueso": "Spine2"
+ },
+ "bolsas_lado": {
+  "objetos": [
+   "bolsas_lado"
+  ],
+  "triangulos": 76,
+  "hueso": "Spine2"
+ },
+ "chaleco_ligero": {
+  "objetos": [
+   "chaleco_ligero",
+   "chaleco_ligero#correas",
+   "chaleco_ligero#bolsas"
+  ],
+  "triangulos": 824,
+  "hueso": "Spine2"
+ },
+ "charreteras": {
+  "objetos": [
+   "charreteras"
+  ],
+  "triangulos": 200,
+  "hueso": "Spine2"
+ },
+ "mochila_asalto": {
+  "objetos": [
+   "mochila_asalto",
+   "mochila_asalto#correas",
+   "mochila_asalto#bolsa",
+   "mochila_asalto#duro"
+  ],
+  "triangulos": 884,
+  "hueso": "Spine2"
+ },
+ "mochila_grande": {
+  "objetos": [
+   "mochila_grande",
+   "mochila_grande#bolsas",
+   "mochila_grande#esterilla",
+   "mochila_grande#correas"
+  ],
+  "triangulos": 644,
+  "hueso": "Spine2"
+ },
+ "mochila_radio": {
+  "objetos": [
+   "mochila_radio",
+   "mochila_radio#equipo",
+   "mochila_radio#antena",
+   "mochila_radio#cable"
+  ],
+  "triangulos": 1260,
+  "hueso": "Spine2"
+ },
+ "mochila_medico": {
+  "objetos": [
+   "mochila_medico",
+   "mochila_medico#cruz",
+   "mochila_medico#extras"
+  ],
+  "triangulos": 484,
+  "hueso": "Spine2"
+ },
+ "mochila_hidratacion": {
+  "objetos": [
+   "mochila_hidratacion",
+   "mochila_hidratacion#tubo2"
+  ],
+  "triangulos": 152,
+  "hueso": "Spine2"
+ },
+ "mantilla_ghillie": {
+  "objetos": [
+   "mantilla_ghillie",
+   "mantilla_ghillie#tiras_primario",
+   "mantilla_ghillie#tiras_secundario",
+   "mantilla_ghillie#tiras_camo"
+  ],
+  "triangulos": 1796,
+  "hueso": "Spine2"
+ },
+ "cinturon": {
+  "objetos": [
+   "cinturon",
+   "cinturon#bolsas",
+   "cinturon#hebilla",
+   "cinturon#funda"
+  ],
+  "triangulos": 508,
+  "hueso": "Hips"
+ },
+ "pistolera_muslo": {
+  "objetos": [
+   "pistolera_muslo",
+   "pistolera_muslo#correas"
+  ],
+  "triangulos": 536,
+  "hueso": "RightUpLeg"
+ },
+ "protectores_muslo": {
+  "objetos": [
+   "protectores_muslo",
+   "protectores_muslo#izq"
+  ],
+  "triangulos": 432,
+  "hueso": "RightUpLeg"
+ },
+ "escudo": {
+  "objetos": [
+   "escudo",
+   "escudo#marco",
+   "escudo#cristal",
+   "escudo#franja",
+   "escudo#asa"
+  ],
+  "triangulos": 768,
+  "hueso": "Spine2"
+ },
+ "chaleco_bomba": {
+  "objetos": [
+   "chaleco_bomba",
+   "chaleco_bomba#ladrillos",
+   "chaleco_bomba#cables",
+   "chaleco_bomba#cables2",
+   "chaleco_bomba#detonador",
+   "chaleco_bomba#luz"
+  ],
+  "triangulos": 1352,
+  "hueso": "Spine2"
+ },
+ "bandolera": {
+  "objetos": [
+   "bandolera",
+   "bandolera#granadas",
+   "bandolera#metal"
+  ],
+  "triangulos": 828,
+  "hueso": "Spine2"
+ },
+ "bolsa_granadas": {
+  "objetos": [
+   "bolsa_granadas",
+   "bolsa_granadas#solapa",
+   "bolsa_granadas#granadas",
+   "bolsa_granadas#metal",
+   "bolsa_granadas#correas"
+  ],
+  "triangulos": 680,
+  "hueso": "Hips"
+ },
+ "chaleco_pesado": {
+  "objetos": [
+   "chaleco_pesado",
+   "chaleco_pesado#gorguera",
+   "chaleco_pesado#herrajes",
+   "chaleco_pesado#faldon"
+  ],
+  "triangulos": 1848,
+  "hueso": "Spine2"
+ },
+ "hombreras_pesadas": {
+  "objetos": [
+   "hombreras_pesadas",
+   "hombreras_pesadas#capas",
+   "hombreras_pesadas#izq",
+   "hombreras_pesadas#izq#capas"
+  ],
+  "triangulos": 1072,
+  "hueso": "RightArm"
+ },
+ "cruz_casco": {
+  "objetos": [
+   "cruz_casco",
+   "cruz_casco#cruz"
+  ],
+  "triangulos": 152,
+  "hueso": "Head"
+ },
+ "brazalete": {
+  "objetos": [
+   "brazalete",
+   "brazalete#cruz"
+  ],
+  "triangulos": 152,
+  "hueso": "RightArm"
+ },
+ "brazalete_bando": {
+  "objetos": [
+   "brazalete_bando"
+  ],
+  "triangulos": 128,
+  "hueso": "RightArm"
+ },
+ "radio_hombro": {
+  "objetos": [
+   "radio_hombro"
+  ],
+  "triangulos": 88,
+  "hueso": "Spine2"
+ },
+ "prismaticos": {
+  "objetos": [
+   "prismaticos",
+   "prismaticos#lente"
+  ],
+  "triangulos": 316,
+  "hueso": "Spine2"
+ },
+ "parches": {
+  "objetos": [
+   "parches",
+   "parches#borde",
+   "parches#izq",
+   "parches#izq#borde",
+   "parches#pecho",
+   "parches#pecho2"
+  ],
+  "triangulos": 72,
+  "hueso": "RightArm"
+ }
+}

@@ -1,0 +1,924 @@
+{
+ "barril": {
+  "lod": {
+   "0": 892,
+   "1": 208,
+   "2": 32
+  },
+  "meta": {
+   "kind": "barril",
+   "pintura": 1,
+   "oxido": 0.4,
+   "explosivo": 0,
+   "col": {
+    "shape": "circle",
+    "r": 0.3,
+    "h": 0.9,
+    "surf": "metal"
+   }
+  }
+ },
+ "barril_explosivo": {
+  "lod": {
+   "0": 1032,
+   "1": 236,
+   "2": 32
+  },
+  "meta": {
+   "kind": "barril",
+   "pintura": 1,
+   "oxido": 0.0,
+   "explosivo": 1,
+   "col": {
+    "shape": "circle",
+    "r": 0.3,
+    "h": 0.9,
+    "surf": "metal"
+   }
+  }
+ },
+ "caja_madera": {
+  "lod": {
+   "0": 432,
+   "1": 92,
+   "2": 12
+  },
+  "meta": {
+   "kind": "caja",
+   "oxido": 0.0,
+   "col": {
+    "shape": "box",
+    "hx": 0.4,
+    "hz": 0.4,
+    "h": 0.8,
+    "surf": "madera"
+   }
+  }
+ },
+ "palet": {
+  "lod": {
+   "0": 132,
+   "1": 132,
+   "2": 12
+  },
+  "meta": {
+   "kind": "palet",
+   "oxido": 0.0,
+   "col": {
+    "shape": "box",
+    "hx": 0.6,
+    "hz": 0.4,
+    "h": 0.15,
+    "surf": "madera"
+   }
+  }
+ },
+ "caja_municion": {
+  "lod": {
+   "0": 116,
+   "1": 12,
+   "2": 12
+  },
+  "meta": {
+   "kind": "caja",
+   "pintura": 1,
+   "oxido": 0.2,
+   "col": {
+    "shape": "box",
+    "hx": 0.28,
+    "hz": 0.14,
+    "h": 0.3,
+    "surf": "metal"
+   }
+  }
+ },
+ "contenedor": {
+  "lod": {
+   "0": 1024,
+   "1": 262,
+   "2": 12
+  },
+  "meta": {
+   "kind": "contenedor",
+   "pintura": 1,
+   "oxido": 0.35,
+   "col": {
+    "shape": "box",
+    "hx": 1.22,
+    "hz": 3.03,
+    "h": 2.59,
+    "surf": "metal"
+   }
+  }
+ },
+ "contenedor_basura": {
+  "lod": {
+   "0": 488,
+   "1": 176,
+   "2": 12
+  },
+  "meta": {
+   "kind": "contenedor",
+   "pintura": 1,
+   "oxido": 0.1,
+   "col": {
+    "shape": "box",
+    "hx": 0.6,
+    "hz": 0.55,
+    "h": 1.25,
+    "surf": "metal"
+   }
+  }
+ },
+ "cono": {
+  "lod": {
+   "0": 152,
+   "1": 112,
+   "2": 60
+  },
+  "meta": {
+   "kind": "cono",
+   "oxido": 0.0,
+   "col": {
+    "shape": "circle",
+    "r": 0.16,
+    "h": 0.7,
+    "surf": "goma"
+   }
+  }
+ },
+ "neumaticos": {
+  "lod": {
+   "0": 864,
+   "1": 576,
+   "2": 192
+  },
+  "meta": {
+   "kind": "neumaticos",
+   "oxido": 0.0,
+   "col": {
+    "shape": "circle",
+    "r": 0.36,
+    "h": 0.62,
+    "surf": "goma"
+   }
+  }
+ },
+ "barrera_hormigon": {
+  "lod": {
+   "0": 212,
+   "1": 36,
+   "2": 36
+  },
+  "meta": {
+   "kind": "barrera",
+   "oxido": 0.0,
+   "col": {
+    "shape": "box",
+    "hx": 0.3,
+    "hz": 1.5,
+    "h": 0.81,
+    "surf": "hormigon"
+   }
+  }
+ },
+ "sacos_arena": {
+  "lod": {
+   "0": 1008,
+   "1": 176,
+   "2": 12
+  },
+  "meta": {
+   "kind": "cobertura",
+   "oxido": 0.0,
+   "col": {
+    "shape": "box",
+    "hx": 1.1,
+    "hz": 0.3,
+    "h": 0.9,
+    "surf": "tela"
+   }
+  }
+ },
+ "erizo_checo": {
+  "lod": {
+   "0": 60,
+   "1": 60,
+   "2": 36
+  },
+  "meta": {
+   "kind": "barrera",
+   "oxido": 0.6,
+   "col": {
+    "shape": "circle",
+    "r": 0.55,
+    "h": 1.0,
+    "surf": "metal"
+   }
+  }
+ },
+ "barricada_madera": {
+  "lod": {
+   "0": 288,
+   "1": 108,
+   "2": 12
+  },
+  "meta": {
+   "kind": "cobertura",
+   "oxido": 0.0,
+   "col": {
+    "shape": "box",
+    "hx": 1.0,
+    "hz": 0.15,
+    "h": 1.0,
+    "surf": "madera"
+   }
+  }
+ },
+ "valla_obra": {
+  "lod": {
+   "0": 404,
+   "1": 152,
+   "2": 48
+  },
+  "meta": {
+   "kind": "valla",
+   "oxido": 0.2,
+   "col": {
+    "shape": "box",
+    "hx": 1.0,
+    "hz": 0.1,
+    "h": 1.1,
+    "surf": "metal"
+   }
+  }
+ },
+ "muro_piedra": {
+  "lod": {
+   "0": 968,
+   "1": 188,
+   "2": 12
+  },
+  "meta": {
+   "kind": "cobertura",
+   "oxido": 0.0,
+   "col": {
+    "shape": "box",
+    "hx": 1.0,
+    "hz": 0.28,
+    "h": 1.05,
+    "surf": "hormigon"
+   }
+  }
+ },
+ "puesto_control": {
+  "lod": {
+   "0": 460,
+   "1": 120,
+   "2": 24
+  },
+  "meta": {
+   "kind": "caseta",
+   "pintura": 1,
+   "oxido": 0.25,
+   "col": {
+    "shape": "box",
+    "hx": 1.1,
+    "hz": 1.1,
+    "h": 2.5,
+    "surf": "metal"
+   }
+  }
+ },
+ "barrera_paso": {
+  "lod": {
+   "0": 170,
+   "1": 76,
+   "2": 36
+  },
+  "meta": {
+   "kind": "barrera",
+   "pintura": 1,
+   "oxido": 0.1,
+   "col": [
+    {
+     "shape": "box",
+     "hx": 0.16,
+     "hz": 0.16,
+     "h": 1.1,
+     "surf": "metal",
+     "ox": 0.0,
+     "oy": 0.0
+    },
+    {
+     "shape": "box",
+     "hx": 2.05,
+     "hz": 0.06,
+     "h": 1.05,
+     "surf": "metal",
+     "ox": 2.2,
+     "oy": 0.0
+    }
+   ]
+  }
+ },
+ "valla_peatonal": {
+  "lod": {
+   "0": 268,
+   "1": 184,
+   "2": 12
+  },
+  "meta": {
+   "kind": "valla",
+   "oxido": 0.25,
+   "col": {
+    "shape": "box",
+    "hx": 1.0,
+    "hz": 0.15,
+    "h": 1.1,
+    "surf": "metal"
+   }
+  }
+ },
+ "escombros": {
+  "lod": {
+   "0": 768,
+   "1": 96,
+   "2": 36
+  },
+  "meta": {
+   "kind": "escombros",
+   "oxido": 0.0,
+   "col": {
+    "shape": "circle",
+    "r": 1.0,
+    "h": 0.7,
+    "surf": "hormigon"
+   }
+  }
+ },
+ "farola": {
+  "lod": {
+   "0": 461,
+   "1": 207,
+   "2": 83
+  },
+  "meta": {
+   "kind": "farola",
+   "pintura": 1,
+   "oxido": 0.1,
+   "luz": [
+    1.08,
+    0.0,
+    4.97
+   ],
+   "col": {
+    "shape": "circle",
+    "r": 0.17,
+    "h": 5.2,
+    "surf": "metal"
+   }
+  }
+ },
+ "banco": {
+  "lod": {
+   "0": 316,
+   "1": 140,
+   "2": 12
+  },
+  "meta": {
+   "kind": "banco",
+   "oxido": 0.3,
+   "col": {
+    "shape": "box",
+    "hx": 0.9,
+    "hz": 0.26,
+    "h": 0.85,
+    "surf": "madera"
+   }
+  }
+ },
+ "papelera": {
+  "lod": {
+   "0": 186,
+   "1": 142,
+   "2": 24
+  },
+  "meta": {
+   "kind": "papelera",
+   "pintura": 1,
+   "oxido": 0.2,
+   "col": {
+    "shape": "circle",
+    "r": 0.22,
+    "h": 1.05,
+    "surf": "metal"
+   }
+  }
+ },
+ "senal_stop": {
+  "lod": {
+   "0": 96,
+   "1": 88,
+   "2": 40
+  },
+  "meta": {
+   "kind": "senal",
+   "oxido": 0.15,
+   "col": {
+    "shape": "circle",
+    "r": 0.08,
+    "h": 2.5,
+    "surf": "metal"
+   }
+  }
+ },
+ "senal_ceda": {
+  "lod": {
+   "0": 44,
+   "1": 36,
+   "2": 20
+  },
+  "meta": {
+   "kind": "senal",
+   "oxido": 0.15,
+   "col": {
+    "shape": "circle",
+    "r": 0.08,
+    "h": 2.5,
+    "surf": "metal"
+   }
+  }
+ },
+ "senal_prohibido": {
+  "lod": {
+   "0": 192,
+   "1": 136,
+   "2": 40
+  },
+  "meta": {
+   "kind": "senal",
+   "oxido": 0.15,
+   "col": {
+    "shape": "circle",
+    "r": 0.08,
+    "h": 2.5,
+    "surf": "metal"
+   }
+  }
+ },
+ "senal_direccion": {
+  "lod": {
+   "0": 96,
+   "1": 56,
+   "2": 24
+  },
+  "meta": {
+   "kind": "senal",
+   "oxido": 0.15,
+   "col": {
+    "shape": "circle",
+    "r": 0.08,
+    "h": 2.5,
+    "surf": "metal"
+   },
+   "pintura": 1
+  }
+ },
+ "cabina_telefonica": {
+  "lod": {
+   "0": 340,
+   "1": 180,
+   "2": 12
+  },
+  "meta": {
+   "kind": "cabina",
+   "pintura": 1,
+   "oxido": 0.1,
+   "col": {
+    "shape": "box",
+    "hx": 0.5,
+    "hz": 0.5,
+    "h": 2.3,
+    "surf": "metal"
+   }
+  }
+ },
+ "tanque_agua": {
+  "lod": {
+   "0": 680,
+   "1": 268,
+   "2": 92
+  },
+  "meta": {
+   "kind": "tanque",
+   "pintura": 1,
+   "oxido": 0.5,
+   "col": {
+    "shape": "circle",
+    "r": 1.0,
+    "h": 4.6,
+    "surf": "metal"
+   }
+  }
+ },
+ "estructura_obra": {
+  "lod": {
+   "0": 544,
+   "1": 312,
+   "2": 12
+  },
+  "meta": {
+   "kind": "andamio",
+   "oxido": 0.3,
+   "col": {
+    "shape": "box",
+    "hx": 1.0,
+    "hz": 0.5,
+    "h": 3.0,
+    "surf": "metal"
+   }
+  }
+ },
+ "generador": {
+  "lod": {
+   "0": 160,
+   "1": 128,
+   "2": 12
+  },
+  "meta": {
+   "kind": "generador",
+   "pintura": 1,
+   "oxido": 0.3,
+   "col": {
+    "shape": "box",
+    "hx": 0.55,
+    "hz": 0.3,
+    "h": 0.8,
+    "surf": "metal"
+   }
+  }
+ },
+ "berlina": {
+  "lod": {
+   "0": 5760,
+   "1": 2268,
+   "2": 556
+  },
+  "meta": {
+   "kind": "coche",
+   "pintura": 1,
+   "oxido": 0.08,
+   "quemado": 0,
+   "vehiculo": 1,
+   "col": {
+    "shape": "box",
+    "hx": 0.935,
+    "hz": 2.275,
+    "h": 1.45,
+    "surf": "metal",
+    "ox": 0.0,
+    "oy": -0.020000000000000018
+   }
+  }
+ },
+ "utilitario": {
+  "lod": {
+   "0": 5616,
+   "1": 2076,
+   "2": 536
+  },
+  "meta": {
+   "kind": "coche",
+   "pintura": 1,
+   "oxido": 0.08,
+   "quemado": 0,
+   "vehiculo": 1,
+   "col": {
+    "shape": "box",
+    "hx": 0.895,
+    "hz": 1.975,
+    "h": 1.48,
+    "surf": "metal",
+    "ox": 0.0,
+    "oy": 0.04999999999999993
+   }
+  }
+ },
+ "furgoneta": {
+  "lod": {
+   "0": 5860,
+   "1": 2192,
+   "2": 540
+  },
+  "meta": {
+   "kind": "coche",
+   "pintura": 1,
+   "oxido": 0.08,
+   "quemado": 0,
+   "vehiculo": 1,
+   "col": {
+    "shape": "box",
+    "hx": 1.005,
+    "hz": 2.5,
+    "h": 2.1,
+    "surf": "metal",
+    "ox": 0.0,
+    "oy": -0.04999999999999982
+   }
+  }
+ },
+ "pickup": {
+  "lod": {
+   "0": 5876,
+   "1": 2276,
+   "2": 576
+  },
+  "meta": {
+   "kind": "coche",
+   "pintura": 1,
+   "oxido": 0.08,
+   "quemado": 0,
+   "vehiculo": 1,
+   "col": {
+    "shape": "box",
+    "hx": 1.03,
+    "hz": 2.65,
+    "h": 1.78,
+    "surf": "metal",
+    "ox": 0.0,
+    "oy": 0.0
+   }
+  }
+ },
+ "todoterreno": {
+  "lod": {
+   "0": 6256,
+   "1": 2284,
+   "2": 520
+  },
+  "meta": {
+   "kind": "coche",
+   "pintura": 1,
+   "oxido": 0.08,
+   "quemado": 0,
+   "vehiculo": 1,
+   "paintset": "militar",
+   "col": {
+    "shape": "box",
+    "hx": 0.99,
+    "hz": 2.1100000000000003,
+    "h": 1.88,
+    "surf": "metal",
+    "ox": 0.0,
+    "oy": -0.010000000000000009
+   }
+  }
+ },
+ "berlina_quemada": {
+  "lod": {
+   "0": 5724,
+   "1": 2268,
+   "2": 556
+  },
+  "meta": {
+   "kind": "coche",
+   "pintura": 1,
+   "oxido": 0.85,
+   "quemado": 1,
+   "vehiculo": 1,
+   "col": {
+    "shape": "box",
+    "hx": 0.935,
+    "hz": 2.275,
+    "h": 1.45,
+    "surf": "metal",
+    "ox": 0.0,
+    "oy": -0.020000000000000018
+   }
+  }
+ },
+ "utilitario_quemado": {
+  "lod": {
+   "0": 5580,
+   "1": 2076,
+   "2": 536
+  },
+  "meta": {
+   "kind": "coche",
+   "pintura": 1,
+   "oxido": 0.85,
+   "quemado": 1,
+   "vehiculo": 1,
+   "col": {
+    "shape": "box",
+    "hx": 0.895,
+    "hz": 1.975,
+    "h": 1.48,
+    "surf": "metal",
+    "ox": 0.0,
+    "oy": 0.04999999999999993
+   }
+  }
+ },
+ "furgoneta_quemada": {
+  "lod": {
+   "0": 5848,
+   "1": 2192,
+   "2": 540
+  },
+  "meta": {
+   "kind": "coche",
+   "pintura": 1,
+   "oxido": 0.85,
+   "quemado": 1,
+   "vehiculo": 1,
+   "col": {
+    "shape": "box",
+    "hx": 1.005,
+    "hz": 2.5,
+    "h": 2.1,
+    "surf": "metal",
+    "ox": 0.0,
+    "oy": -0.04999999999999982
+   }
+  }
+ },
+ "horreo": {
+  "lod": {
+   "0": 1068,
+   "1": 476,
+   "2": 98
+  },
+  "meta": {
+   "kind": "horreo",
+   "oxido": 0.0,
+   "col": {
+    "shape": "box",
+    "hx": 1.75,
+    "hz": 0.65,
+    "h": 3.3,
+    "surf": "hormigon"
+   }
+  }
+ },
+ "cruceiro": {
+  "lod": {
+   "0": 632,
+   "1": 176,
+   "2": 84
+  },
+  "meta": {
+   "kind": "cruceiro",
+   "oxido": 0.0,
+   "col": {
+    "shape": "circle",
+    "r": 0.75,
+    "h": 3.9,
+    "surf": "hormigon"
+   }
+  }
+ },
+ "parada_bus": {
+  "lod": {
+   "0": 392,
+   "1": 232,
+   "2": 36
+  },
+  "meta": {
+   "kind": "parada",
+   "pintura": 1,
+   "oxido": 0.12,
+   "col": [
+    {
+     "shape": "box",
+     "hx": 1.4,
+     "hz": 0.08,
+     "h": 2.3,
+     "surf": "metal",
+     "ox": 0.0,
+     "oy": -0.62
+    },
+    {
+     "shape": "box",
+     "hx": 0.06,
+     "hz": 0.5,
+     "h": 2.3,
+     "surf": "metal",
+     "ox": -1.36,
+     "oy": -0.15
+    }
+   ]
+  }
+ },
+ "bolardo": {
+  "lod": {
+   "0": 135,
+   "1": 30,
+   "2": 12
+  },
+  "meta": {
+   "kind": "bolardo",
+   "oxido": 0.2,
+   "col": {
+    "shape": "circle",
+    "r": 0.09,
+    "h": 0.9,
+    "surf": "metal"
+   }
+  }
+ },
+ "pila_lena": {
+  "lod": {
+   "0": 720,
+   "1": 108,
+   "2": 12
+  },
+  "meta": {
+   "kind": "lena",
+   "oxido": 0.0,
+   "col": {
+    "shape": "box",
+    "hx": 0.95,
+    "hz": 0.3,
+    "h": 1.05,
+    "surf": "madera"
+   }
+  }
+ },
+ "barca": {
+  "lod": {
+   "0": 364,
+   "1": 168,
+   "2": 68
+  },
+  "meta": {
+   "kind": "barca",
+   "pintura": 1,
+   "oxido": 0.12,
+   "col": {
+    "shape": "box",
+    "hx": 0.75,
+    "hz": 2.0,
+    "h": 0.7,
+    "surf": "madera"
+   }
+  }
+ },
+ "avion_br": {
+  "lod": {
+   "0": 1628,
+   "1": 880,
+   "2": 880
+  },
+  "meta": {
+   "kind": "avion",
+   "pintura": 1,
+   "oxido": 0.0,
+   "helices": [
+    [
+     -5.2,
+     3.75,
+     1.05
+    ],
+    [
+     5.2,
+     3.75,
+     1.05
+    ]
+   ],
+   "altura": 6.0
+  }
+ },
+ "avion_helice": {
+  "lod": {
+   "0": 172,
+   "1": 172,
+   "2": 172
+  },
+  "meta": {
+   "kind": "avion",
+   "oxido": 0.0,
+   "altura": 6.0
+  }
+ },
+ "caja_suministros": {
+  "lod": {
+   "0": 764,
+   "1": 372,
+   "2": 24
+  },
+  "meta": {
+   "kind": "suministros",
+   "pintura": 1,
+   "oxido": 0.0,
+   "col": {
+    "shape": "box",
+    "hx": 0.5,
+    "hz": 0.37,
+    "h": 0.66,
+    "surf": "metal"
+   }
+  }
+ }
+}

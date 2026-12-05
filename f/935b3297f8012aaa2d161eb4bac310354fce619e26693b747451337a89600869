@@ -1,0 +1,12 @@
+{
+ "count": 71970,
+ "f32": "trees.f32",
+ "u8": "trees.u8",
+ "off": "trees_off.u32",
+ "kinds": [
+  "latifolio",
+  "conifera",
+  "eucalipto"
+ ],
+ "fuente": "Copas detectadas en la foto aerea PNOA (IGN, CC-BY 4.0); alturas: Meta y World Resources Institute, High Resolution Canopy Height Maps (CC-BY 4.0), con relacion radio-altura donde el mapa no llega."
+}

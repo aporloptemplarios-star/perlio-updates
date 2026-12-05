@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "origin": {
+  "lat": 43.4553867,
+  "lon": -8.1671134,
+  "h": 55.0
+ },
+ "half": 8000.0,
+ "n": 3200,
+ "step": 5.0,
+ "xmin": -8000.0,
+ "zmin": -8000.0,
+ "terrain": {
+  "file": "terrain.u16",
+  "scale": 0.02,
+  "offset": -100.0
+ },
+ "buildings": {
+  "count": 45138,
+  "xz": "bld_xz.f32",
+  "off": "bld_off.u32",
+  "h": "bld_h.f32",
+  "attr": "bld_attr.f32",
+  "attrStride": 8,
+  "catastro": 15876
+ },
+ "fuente": "Terreno: MDT05 IGN-CNIG (CC-BY 4.0). Edificios: Catastro (CC-BY 4.0) cerca de Perlio y OpenStreetMap (ODbL) en el resto."
+}
